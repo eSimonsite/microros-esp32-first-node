@@ -1,5 +1,7 @@
 # micro-ROS on ESP32: your first ROS 2 node
 
+**English** | [Español](README.es.md)
+
 Small, tested examples to turn an **ESP32** into a ROS 2 node with **micro-ROS** over a USB cable, built with **PlatformIO**.
 
 - `contador`: publishes a counter every second on `/esp32/contador` (`std_msgs/Int32`).
@@ -95,5 +97,7 @@ Raw data: `measurement/results_2026-10-30.csv`. To repeat it, run `measurement/r
 ## More
 
 There is a step-by-step guide in Spanish, with diagrams and real terminal output: [micro-ROS con ESP32: tu primer nodo de ROS 2](https://esimonsite.com/articulos/microros-esp32-primer-nodo/). The video version is [on YouTube](https://www.youtube.com/watch?v=WVBS9XcvICQ).
+
+---
 
 MIT License · [eSimon](https://esimonsite.com)
